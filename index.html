@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global E-Commerce Sales Analysis | Kelompok 10</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <span class="brand-icon"><i class="fas fa-chart-line"></i></span>
+        <span class="brand-text">E-Commerce <span class="brand-accent">Analysis</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#situation" class="nav-link">Situation</a></li>
+        <li><a href="#complication" class="nav-link">Complication</a></li>
+        <li><a href="#resolution" class="nav-link">Resolution</a></li>
+        <li><a href="#conclusion" class="nav-link">Conclusion</a></li>
+        <li><a href="#tableau-dashboard" class="nav-cta">Dashboard <i class="fas fa-external-link-alt"></i></a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content fade-in">
+
+        <!-- Badges -->
+        <div class="hero-badges">
+          <span class="badge badge-primary"><i class="fas fa-chart-bar"></i> Tableau Public</span>
+          <span class="badge badge-secondary"><i class="fab fa-kaggle"></i> Kaggle Dataset</span>
+          <span class="badge badge-tertiary"><i class="fas fa-sitemap"></i> SCR Framework</span>
+        </div>
+
+        <!-- Main heading -->
+        <h1 class="hero-title">
+          Global E-Commerce<br />
+          <span class="title-gradient">Sales Analysis</span><br />
+          <span class="title-sub-word">& Market Expansion</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Data-driven analysis using the <strong>Situation–Complication–Resolution (SCR) Framework</strong> to evaluate global e-commerce sales performance, identify business challenges, and discover market expansion opportunities.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-actions">
+          <a href="#situation" class="btn btn-primary">
+            <i class="fas fa-chart-area"></i> View Analysis
+          </a>
+          <a href="#tableau-dashboard" class="btn btn-outline">
+            <i class="fas fa-external-link-alt"></i> Tableau Dashboard
+          </a>
+        </div>
+
+        <!-- Academic Project Card -->
+        <div class="academic-card fade-in-up">
+          <div class="academic-card-inner">
+            <div class="academic-info-block">
+              <div class="academic-icon-wrap">
+                <i class="fas fa-users"></i>
+              </div>
+              <div class="academic-info-text">
+                <span class="academic-label">Kelompok</span>
+                <span class="academic-value">Kelompok 10</span>
+              </div>
+            </div>
+            <div class="academic-divider"></div>
+            <div class="academic-info-block">
+              <div class="academic-icon-wrap">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="academic-info-text">
+                <span class="academic-label">Mata Kuliah</span>
+                <span class="academic-value">Data Visualisasi</span>
+              </div>
+            </div>
+            <div class="academic-divider"></div>
+            <div class="academic-info-block">
+              <div class="academic-icon-wrap">
+                <i class="fas fa-book-open"></i>
+              </div>
+              <div class="academic-info-text">
+                <span class="academic-label">Program Studi</span>
+                <span class="academic-value">Sistem Informasi</span>
+              </div>
+            </div>
+            <div class="academic-divider"></div>
+            <div class="academic-members">
+              <div class="academic-member">
+                <div class="member-avatar">A</div>
+                <div class="member-info">
+                  <span class="member-name">Alfina Rahma Fitrianah</span>
+                  <span class="member-npm">NPM 23082010002</span>
+                </div>
+              </div>
+              <div class="academic-member">
+                <div class="member-avatar">M</div>
+                <div class="member-info">
+                  <span class="member-name">Melati Nurma Maghfirullah</span>
+                  <span class="member-npm">NPM 23082010018</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Connect With Us -->
+        <div class="hero-connect fade-in-up">
+          <span class="connect-label"><i class="fas fa-link"></i> Terhubung dengan Kami</span>
+          <div class="connect-links">
+            <a href="https://www.linkedin.com/in/alfina-rahma-fitrianah" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn Alfina</span>
+            </a>
+            <a href="https://www.linkedin.com/in/melati-nurma-maghfirullah" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn Melati</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT PROJECT ═══════════════════ -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="section-eyebrow fade-in">
+        <span><i class="fas fa-info-circle"></i> Project Overview</span>
+      </div>
+      <h2 class="section-title fade-in">Tentang Proyek Ini</h2>
+
+      <div class="about-grid fade-in-up">
+        <div class="about-main-card">
+          <div class="about-icon-header">
+            <i class="fas fa-globe"></i>
+          </div>
+          <p class="about-desc">
+            Proyek ini menganalisis transaksi penjualan e-commerce global menggunakan dataset publik dari Kaggle. Analisis disusun menggunakan kerangka <strong>Situation–Complication–Resolution (SCR)</strong> untuk mengubah data mentah menjadi wawasan bisnis yang dapat ditindaklanjuti.
+          </p>
+          <div class="scr-steps">
+            <div class="scr-step">
+              <div class="scr-step-num">S</div>
+              <div class="scr-step-text">
+                <strong>Situation</strong>
+                <span>Gambaran kondisi penjualan saat ini</span>
+              </div>
+            </div>
+            <div class="scr-arrow"><i class="fas fa-arrow-right"></i></div>
+            <div class="scr-step">
+              <div class="scr-step-num c">C</div>
+              <div class="scr-step-text">
+                <strong>Complication</strong>
+                <span>Tantangan yang menghambat pertumbuhan</span>
+              </div>
+            </div>
+            <div class="scr-arrow"><i class="fas fa-arrow-right"></i></div>
+            <div class="scr-step">
+              <div class="scr-step-num r">R</div>
+              <div class="scr-step-text">
+                <strong>Resolution</strong>
+                <span>Peluang ekspansi pasar baru</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-meta-cards">
+          <div class="meta-card fade-in-up">
+            <div class="meta-icon"><i class="fab fa-kaggle"></i></div>
+            <div class="meta-content">
+              <span class="meta-label">Dataset Source</span>
+              <span class="meta-value">Multi Source Data for E-Commerce Sales Prediction</span>
+              <span class="meta-sub">A Data-Driven Approach to Global Retail Sales Prediction</span>
+            </div>
+          </div>
+          <div class="meta-card fade-in-up">
+            <div class="meta-icon"><i class="fas fa-chart-pie"></i></div>
+            <div class="meta-content">
+              <span class="meta-label">Analysis Tool</span>
+              <span class="meta-value">Tableau Public</span>
+              <span class="meta-sub">Interactive data visualization platform</span>
+            </div>
+          </div>
+          <div class="meta-card fade-in-up">
+            <div class="meta-icon"><i class="fas fa-sitemap"></i></div>
+            <div class="meta-content">
+              <span class="meta-label">Framework</span>
+              <span class="meta-value">SCR Framework</span>
+              <span class="meta-sub">Situation – Complication – Resolution</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 1 — SITUATION ═══════════════════ -->
+  <section class="analysis-section situation-section" id="situation">
+    <div class="container">
+
+      <div class="section-header fade-in">
+        <div class="section-badge situation-badge">
+          <span class="badge-letter">S</span>
+          <span>Situation</span>
+        </div>
+        <h2 class="section-title">Bagaimana Kondisi Penjualan<br /><span class="text-accent">E-Commerce Global?</span></h2>
+        <p class="section-desc">
+          Dashboard ini memberikan gambaran umum mengenai performa bisnis e-commerce global. Fokus utama pada kondisi penjualan saat ini, distribusi pasar, kontribusi produk, serta pola transaksi pelanggan.
+        </p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid fade-in-up">
+        <div class="kpi-card">
+          <div class="kpi-icon"><i class="fas fa-pound-sign"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Total Penjualan</span>
+            <span class="kpi-value">£2.695K</span>
+            <span class="kpi-trend up"><i class="fas fa-arrow-trend-up"></i> Selama periode pengamatan</span>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon"><i class="fas fa-users"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Total Pelanggan</span>
+            <span class="kpi-value">4.012</span>
+            <span class="kpi-trend up"><i class="fas fa-globe"></i> Pelanggan aktif global</span>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon"><i class="fas fa-earth-americas"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Jumlah Negara</span>
+            <span class="kpi-value">34</span>
+            <span class="kpi-trend up"><i class="fas fa-map-marker-alt"></i> Jangkauan pasar global</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tableau Embed Area -->
+      <div class="tableau-embed-area fade-in-up" id="tableau-dashboard">
+        <div class="tableau-embed-header">
+          <div class="tableau-embed-title">
+            <i class="fas fa-chart-bar"></i>
+            <span>Situation Dashboard — Global Sales Overview</span>
+          </div>
+          <div class="tableau-embed-actions">
+            <span class="tableau-badge"><i class="fas fa-circle tableau-live"></i> Live Dashboard</span>
+          </div>
+        </div>
+        <div class="tableau-placeholder">
+          <div class='tableauPlaceholder' id='viz1781603554546' style='position: relative; width: 100%;'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Situation&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /><param name='embed_code_version' value='3' /><param name='site_root' value='' /><param name='name' value='GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Situation' /><param name='tabs' value='yes' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Situation&#47;1.png' /><param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-GB' /></object></div>
+          <script type='text/javascript'>
+            var divElement = document.getElementById('viz1781603554546');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width  = '100%';
+            vizElement.style.minHeight = '850px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+          </script>
+        </div>
+      </div>
+
+      <!-- Key Findings -->
+      <div class="findings-section fade-in-up">
+        <h3 class="findings-title"><i class="fas fa-magnifying-glass-chart"></i> Key Findings</h3>
+        <div class="findings-grid">
+          <div class="finding-item">
+            <div class="finding-icon"><i class="fas fa-pound-sign"></i></div>
+            <p>Penjualan mencapai <strong>£2.695K</strong> selama periode pengamatan.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon"><i class="fas fa-earth-americas"></i></div>
+            <p>Bisnis telah menjangkau <strong>34 negara</strong> dengan total <strong>4.012 pelanggan</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon"><i class="fas fa-chart-line"></i></div>
+            <p>Penjualan bulanan menunjukkan tren meningkat dan mencapai puncak pada <strong>November 2010 sebesar £355K</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon"><i class="fas fa-flag"></i></div>
+            <p><strong>United Kingdom</strong> menjadi pasar terbesar dengan penjualan <strong>£1.309K</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon"><i class="fas fa-box"></i></div>
+            <p>Produk <strong>22423</strong> merupakan produk dengan kontribusi penjualan tertinggi.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon"><i class="fas fa-calendar-week"></i></div>
+            <p>Sebanyak <strong>90,26% transaksi</strong> terjadi pada hari kerja (weekday).</p>
+          </div>
+        </div>
+
+        <div class="insight-box insight-info fade-in-up">
+          <div class="insight-icon"><i class="fas fa-lightbulb"></i></div>
+          <p>"Bisnis menunjukkan performa yang kuat, namun penjualan masih sangat terkonsentrasi pada beberapa negara utama sehingga meningkatkan ketergantungan terhadap pasar tertentu."</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 2 — COMPLICATION ═══════════════════ -->
+  <section class="analysis-section complication-section" id="complication">
+    <div class="container">
+
+      <div class="section-header fade-in">
+        <div class="section-badge complication-badge">
+          <span class="badge-letter">C</span>
+          <span>Complication</span>
+        </div>
+        <h2 class="section-title">Faktor Apa yang Menghambat<br /><span class="text-accent">Pertumbuhan Penjualan?</span></h2>
+        <p class="section-desc">
+          Meskipun memiliki performa penjualan yang tinggi, terdapat berbagai tantangan yang berpotensi menghambat pertumbuhan bisnis, mulai dari fluktuasi penjualan hingga ketimpangan kontribusi antar negara.
+        </p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid fade-in-up">
+        <div class="kpi-card kpi-warning">
+          <div class="kpi-icon"><i class="fas fa-receipt"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Average Order Value</span>
+            <span class="kpi-value">£671,7</span>
+            <span class="kpi-trend warning"><i class="fas fa-minus"></i> Per transaksi</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-warning">
+          <div class="kpi-icon"><i class="fas fa-arrow-trend-up"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">GDP Growth Rata-rata</span>
+            <span class="kpi-value">46%</span>
+            <span class="kpi-trend warning"><i class="fas fa-chart-line"></i> Rata-rata negara sasaran</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-danger">
+          <div class="kpi-icon"><i class="fas fa-circle-exclamation"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Inflasi Rata-rata</span>
+            <span class="kpi-value">110%</span>
+            <span class="kpi-trend danger"><i class="fas fa-arrow-trend-up"></i> Risiko tinggi</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tableau Embed Area -->
+      <div class="tableau-embed-area fade-in-up">
+        <div class="tableau-embed-header">
+          <div class="tableau-embed-title">
+            <i class="fas fa-chart-bar"></i>
+            <span>Complication Dashboard — Sales Volatility & Market Gaps</span>
+          </div>
+          <div class="tableau-embed-actions">
+            <span class="tableau-badge"><i class="fas fa-circle tableau-live"></i> Live Dashboard</span>
+          </div>
+        </div>
+        <div class="tableau-placeholder">
+          <div class='tableauPlaceholder' id='viz1781603567251' style='position: relative; width: 100%;'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Complication&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /><param name='embed_code_version' value='3' /><param name='site_root' value='' /><param name='name' value='GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Complication' /><param name='tabs' value='yes' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Complication&#47;1.png' /><param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-GB' /></object></div>
+          <script type='text/javascript'>
+            var divElement = document.getElementById('viz1781603567251');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width  = '100%';
+            vizElement.style.minHeight = '850px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+          </script>
+        </div>
+      </div>
+
+      <!-- Key Findings -->
+      <div class="findings-section fade-in-up">
+        <h3 class="findings-title"><i class="fas fa-magnifying-glass-chart"></i> Key Findings</h3>
+        <div class="findings-grid">
+          <div class="finding-item">
+            <div class="finding-icon warning"><i class="fas fa-chart-line"></i></div>
+            <p>Pertumbuhan penjualan sangat <strong>fluktuatif</strong> sepanjang periode pengamatan.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon warning"><i class="fas fa-arrow-trend-up"></i></div>
+            <p>Pertumbuhan tertinggi terjadi pada <strong>Maret 2010</strong> sebesar <strong>38,5%</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon danger"><i class="fas fa-arrow-trend-down"></i></div>
+            <p>Penurunan terbesar terjadi pada <strong>Desember 2010</strong> sebesar <strong>-74,8%</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon danger"><i class="fas fa-scale-unbalanced"></i></div>
+            <p>Terdapat <strong>kesenjangan penjualan yang signifikan</strong> antar negara.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon warning"><i class="fas fa-map-location-dot"></i></div>
+            <p><strong>Nigeria</strong> hanya menghasilkan £140 dan <strong>Brazil</strong> £268.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon warning"><i class="fas fa-chart-scatter-3d"></i></div>
+            <p>GDP dan inflasi tidak menunjukkan hubungan langsung yang kuat terhadap penjualan.</p>
+          </div>
+        </div>
+
+        <div class="insight-box insight-warning fade-in-up">
+          <div class="insight-icon"><i class="fas fa-triangle-exclamation"></i></div>
+          <p>"Besarnya penjualan global belum menjamin kestabilan bisnis. Ketergantungan pada beberapa pasar utama dan tingginya volatilitas penjualan menjadi tantangan utama yang perlu diatasi."</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SECTION 3 — RESOLUTION ═══════════════════ -->
+  <section class="analysis-section resolution-section" id="resolution">
+    <div class="container">
+
+      <div class="section-header fade-in">
+        <div class="section-badge resolution-badge">
+          <span class="badge-letter">R</span>
+          <span>Resolution</span>
+        </div>
+        <h2 class="section-title">Di Mana Peluang Ekspansi Pasar<br /><span class="text-accent">yang Paling Menjanjikan?</span></h2>
+        <p class="section-desc">
+          Bagian ini berfokus pada identifikasi peluang pasar menggunakan pendekatan sales per capita, analisis potensi negara, dan proyeksi penjualan masa depan.
+        </p>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid fade-in-up">
+        <div class="kpi-card kpi-success">
+          <div class="kpi-icon"><i class="fas fa-person"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Sales per Capita</span>
+            <span class="kpi-value">£0,05</span>
+            <span class="kpi-trend up"><i class="fas fa-users"></i> Rata-rata global</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-success">
+          <div class="kpi-icon"><i class="fas fa-star"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">Negara Prioritas</span>
+            <span class="kpi-value">Ireland</span>
+            <span class="kpi-trend up"><i class="fas fa-trophy"></i> Sales per capita tertinggi</span>
+          </div>
+        </div>
+        <div class="kpi-card kpi-success">
+          <div class="kpi-icon"><i class="fas fa-earth-europe"></i></div>
+          <div class="kpi-body">
+            <span class="kpi-label">GDP Global</span>
+            <span class="kpi-value">£2.161B</span>
+            <span class="kpi-trend up"><i class="fas fa-globe"></i> Potensi pasar</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tableau Embed Area -->
+      <div class="tableau-embed-area fade-in-up">
+        <div class="tableau-embed-header">
+          <div class="tableau-embed-title">
+            <i class="fas fa-chart-bar"></i>
+            <span>Resolution Dashboard — Market Expansion Opportunities</span>
+          </div>
+          <div class="tableau-embed-actions">
+            <span class="tableau-badge"><i class="fas fa-circle tableau-live"></i> Live Dashboard</span>
+          </div>
+        </div>
+        <div class="tableau-placeholder">
+          <div class='tableauPlaceholder' id='viz1781603578986' style='position: relative; width: 100%;'><noscript><a href='#'><img alt=' ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Resolution&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /><param name='embed_code_version' value='3' /><param name='site_root' value='' /><param name='name' value='GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Resolution' /><param name='tabs' value='yes' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalE-CommerceSalesPerformanceAnalysisandMarketExpansionStrategyUsingtheSCRFramework&#47;Resolution&#47;1.png' /><param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-GB' /></object></div>
+          <script type='text/javascript'>
+            var divElement = document.getElementById('viz1781603578986');
+            var vizElement = divElement.getElementsByTagName('object')[0];
+            vizElement.style.width  = '100%';
+            vizElement.style.minHeight = '850px';
+            var scriptElement = document.createElement('script');
+            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+            vizElement.parentNode.insertBefore(scriptElement, vizElement);
+          </script>
+        </div>
+      </div>
+
+      <!-- Key Findings -->
+      <div class="findings-section fade-in-up">
+        <h3 class="findings-title"><i class="fas fa-magnifying-glass-chart"></i> Key Findings</h3>
+        <div class="findings-grid">
+          <div class="finding-item">
+            <div class="finding-icon success"><i class="fas fa-chart-line"></i></div>
+            <p>Forecast menunjukkan penjualan tetap berada di atas <strong>£300K</strong> pada awal tahun 2011.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon success"><i class="fas fa-users"></i></div>
+            <p>Populasi besar <strong>tidak selalu menghasilkan penjualan tinggi</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon success"><i class="fas fa-star"></i></div>
+            <p><strong>Ireland</strong> memiliki sales per capita tertinggi sebesar <strong>£0,078</strong>.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon success"><i class="fas fa-chart-column"></i></div>
+            <p><strong>Netherlands</strong> dan <strong>Denmark</strong> juga menunjukkan potensi pasar yang menjanjikan.</p>
+          </div>
+          <div class="finding-item">
+            <div class="finding-icon success"><i class="fas fa-bullseye"></i></div>
+            <p>Analisis per kapita memberikan perspektif yang lebih akurat dibanding total penjualan semata.</p>
+          </div>
+        </div>
+
+        <div class="insight-box insight-success fade-in-up">
+          <div class="insight-icon"><i class="fas fa-rocket"></i></div>
+          <p>"Ireland merupakan target ekspansi paling potensial karena mampu menghasilkan nilai penjualan tertinggi per kapita, sehingga memberikan peluang pertumbuhan yang lebih efisien dibanding pasar yang hanya besar secara populasi."</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONCLUSION ═══════════════════ -->
+  <section class="conclusion-section" id="conclusion">
+    <div class="container">
+
+      <div class="section-header fade-in">
+        <div class="section-badge conclusion-badge">
+          <i class="fas fa-flag-checkered"></i>
+          <span>Conclusion</span>
+        </div>
+        <h2 class="section-title">Kesimpulan & <span class="text-accent">Rekomendasi</span></h2>
+      </div>
+
+      <div class="conclusion-grid fade-in-up">
+        <!-- Left: Kesimpulan -->
+        <div class="conclusion-card conclusion-left">
+          <div class="conclusion-card-header">
+            <div class="conclusion-card-icon">
+              <i class="fas fa-clipboard-check"></i>
+            </div>
+            <h3>Kesimpulan</h3>
+          </div>
+          <p class="conclusion-text">
+            Analisis menunjukkan bahwa bisnis memiliki performa penjualan yang kuat dengan jangkauan global yang luas. Namun, penjualan masih terkonsentrasi pada beberapa negara utama dan menunjukkan volatilitas yang cukup tinggi.
+          </p>
+          <p class="conclusion-text">
+            Analisis <strong>sales per capita</strong> mengungkap peluang pasar yang sebelumnya tidak terlihat jika hanya menggunakan total penjualan. Hal ini membuka dimensi baru dalam strategi ekspansi yang lebih efisien.
+          </p>
+          <div class="conclusion-stats">
+            <div class="conclusion-stat">
+              <span class="stat-num">34</span>
+              <span class="stat-label">Negara Dijangkau</span>
+            </div>
+            <div class="conclusion-stat">
+              <span class="stat-num">£2.695K</span>
+              <span class="stat-label">Total Penjualan</span>
+            </div>
+            <div class="conclusion-stat">
+              <span class="stat-num">4.012</span>
+              <span class="stat-label">Total Pelanggan</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Rekomendasi -->
+        <div class="conclusion-card conclusion-right">
+          <div class="conclusion-card-header">
+            <div class="conclusion-card-icon reco">
+              <i class="fas fa-list-check"></i>
+            </div>
+            <h3>Rekomendasi</h3>
+          </div>
+          <div class="reco-list">
+            <div class="reco-item">
+              <div class="reco-num">01</div>
+              <div class="reco-content">
+                <strong>Prioritaskan ekspansi ke Ireland</strong>
+                <span>Sebagai target utama ekspansi berdasarkan sales per capita tertinggi</span>
+              </div>
+            </div>
+            <div class="reco-item">
+              <div class="reco-num">02</div>
+              <div class="reco-content">
+                <strong>Evaluasi peluang di Netherlands & Denmark</strong>
+                <span>Keduanya menunjukkan potensi pasar yang sangat menjanjikan</span>
+              </div>
+            </div>
+            <div class="reco-item">
+              <div class="reco-num">03</div>
+              <div class="reco-content">
+                <strong>Kurangi ketergantungan terhadap UK</strong>
+                <span>Diversifikasi pasar untuk mengurangi risiko ketergantungan</span>
+              </div>
+            </div>
+            <div class="reco-item">
+              <div class="reco-num">04</div>
+              <div class="reco-content">
+                <strong>Fokus pada produk kontributor tertinggi</strong>
+                <span>Optimasi portofolio produk berdasarkan kontribusi penjualan</span>
+              </div>
+            </div>
+            <div class="reco-item">
+              <div class="reco-num">05</div>
+              <div class="reco-content">
+                <strong>Maksimalkan strategi pemasaran weekday</strong>
+                <span>90,26% transaksi terjadi pada hari kerja — optimalkan sumber daya</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Col 1: Project Info -->
+          <div class="footer-col">
+            <div class="footer-brand">
+              <span class="footer-brand-icon"><i class="fas fa-chart-line"></i></span>
+              <span class="footer-brand-name">E-Commerce Analysis</span>
+            </div>
+            <p class="footer-project-title">
+              Global E-Commerce Sales Analysis and Market Expansion Opportunities Using the Situation–Complication–Resolution (SCR) Framework
+            </p>
+            <div class="footer-meta">
+              <span><i class="fas fa-book-open"></i> Mata Kuliah: Data Visualisasi</span>
+              <span><i class="fas fa-users"></i> Kelompok 10</span>
+              <span><i class="fas fa-calendar"></i> Final Project 2026</span>
+            </div>
+          </div>
+
+          <!-- Col 2: Team Members -->
+          <div class="footer-col">
+            <h4 class="footer-col-title"><i class="fas fa-users"></i> Anggota Kelompok</h4>
+            <div class="footer-members">
+              <div class="footer-member">
+                <div class="footer-member-avatar">A</div>
+                <div class="footer-member-info">
+                  <span class="footer-member-name">Alfina Rahma Fitrianah</span>
+                  <span class="footer-member-npm">NPM 23082010002</span>
+                </div>
+              </div>
+              <div class="footer-member">
+                <div class="footer-member-avatar">M</div>
+                <div class="footer-member-info">
+                  <span class="footer-member-name">Melati Nurma Maghfirullah</span>
+                  <span class="footer-member-npm">NPM 23082010018</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 3: LinkedIn & Contact -->
+          <div class="footer-col">
+            <h4 class="footer-col-title"><i class="fas fa-link"></i> Terhubung dengan Kami</h4>
+            <p class="footer-connect-desc">Temukan kami di LinkedIn untuk terhubung secara profesional.</p>
+            <div class="footer-linkedin-list">
+              <a href="https://www.linkedin.com/in/alfina-rahma-fitrianah" target="_blank" rel="noopener noreferrer" class="footer-linkedin-btn">
+                <i class="fab fa-linkedin"></i>
+                <div>
+                  <span class="linkedin-name">Alfina Rahma Fitrianah</span>
+                  <span class="linkedin-handle">@alfina-rahma-fitrianah</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/melati-nurma-maghfirullah" target="_blank" rel="noopener noreferrer" class="footer-linkedin-btn">
+                <i class="fab fa-linkedin"></i>
+                <div>
+                  <span class="linkedin-name">Melati Nurma Maghfirullah</span>
+                  <span class="linkedin-handle">@melati-nurma-maghfirullah</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <span class="footer-copy">© 2026 Data Visualization Final Project — Kelompok 10, Sistem Informasi</span>
+          <div class="footer-bottom-badges">
+            <span class="footer-badge"><i class="fas fa-chart-bar"></i> Tableau Public</span>
+            <span class="footer-badge"><i class="fab fa-kaggle"></i> Kaggle</span>
+            <span class="footer-badge"><i class="fas fa-sitemap"></i> SCR Framework</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
